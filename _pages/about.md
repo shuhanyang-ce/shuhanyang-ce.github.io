@@ -4,15 +4,14 @@ title: about
 permalink: /
 subtitle: Ph.D. Candidate, College of Engineering, <a href='https://www.uga.edu/'>University of Georgia</a>. Sensing and perception for safety in the built environment.
 
-# Add a headshot: put the photo in assets/img/, then uncomment this block.
-# profile:
-#   align: right
-#   image: prof_pic.jpg
-#   image_circular: false # crops the image to make it circular
-#   more_info: >
-#     <p>College of Engineering</p>
-#     <p>University of Georgia</p>
-#     <p>Athens, GA</p>
+profile:
+  align: right
+  image: prof_pic.jpg
+  image_circular: false # crops the image to make it circular
+  more_info: >
+    <p>College of Engineering</p>
+    <p>University of Georgia</p>
+    <p>Athens, GA</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page

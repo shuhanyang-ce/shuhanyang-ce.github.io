@@ -22,7 +22,7 @@ Personal academic site built with the [al-folio](https://github.com/alshedivat/a
 2. In `_pages/blog.md`, set `nav: true`.
 3. In `_pages/about.md`, set `latest_posts.enabled: true` to list recent posts on the home page.
 
-## Adding a headshot and a CV PDF
+## Headshot and CV PDF
 
-- Put the photo in `assets/img/` as `prof_pic.jpg` and uncomment the `profile` block in `_pages/about.md`.
+- The headshot is `assets/img/prof_pic.jpg`. Replace that file to change the photo.
 - Put the PDF in `assets/pdf/` and uncomment the `cv_pdf` lines in `_data/socials.yml` and `_pages/cv.md`.
