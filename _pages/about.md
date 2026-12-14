@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Candidate, College of Engineering, <a href='https://www.uga.edu/'>University of Georgia</a>. Sensing and perception for safety in the built environment.
+subtitle: Ph.D. Candidate, College of Engineering, <a href='https://www.uga.edu/'>University of Georgia</a>. Multimodal sensing and perception for human safety in the built environment.
 
 profile:
   align: right
