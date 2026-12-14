@@ -1,0 +1,131 @@
+cv:
+  name: Shuhan Yang
+  label: Ph.D. Candidate, College of Engineering, University of Georgia
+  email: Shuhan.Yang3@uga.edu
+  location: Athens, GA
+  summary: My research develops sensing and perception methods for human safety in construction and transportation environments. I organize this work with a Sensing–Perception–Recognition framework, which links sensor measurements to structured records of people, equipment, and site conditions and then to safety judgments.
+
+  social_networks:
+    - network: GitHub
+      username: WhiteMuyi
+    - network: LinkedIn
+      username: shuhanyang-cmu
+
+  sections:
+    Education:
+      - institution: University of Georgia
+        location: Athens, GA
+        area: Engineering, Resilient Infrastructure Systems
+        studyType: Ph.D.
+        start_date: 2023-08
+        end_date: 2027-06
+        highlights:
+          - "Expected June 2027. Advisor: Prof. Linbing Wang."
+          - "Dissertation: Multimodal Sensing and Structured Perception for Human Safety in Built Environments."
+
+      - institution: Carnegie Mellon University
+        location: Pittsburgh, PA
+        area: Civil and Environmental Engineering
+        studyType: M.S.
+        date: 2022-12
+        highlights:
+          - "Advisors: Prof. Pingbo Tang and Prof. Katherine Flanigan."
+
+      - institution: Beijing University of Technology
+        location: Beijing, China
+        area: Civil Engineering
+        studyType: B.S.
+        date: 2021-07
+
+    Experience:
+      - company: University of Georgia, Sensing and Perception Lab
+        position: Graduate Student Researcher
+        location: Athens, GA
+        start_date: 2023-08
+        end_date: present
+        summary: Dissertation research on a Sensing–Perception–Recognition framework for human safety in built environments. The framework links sensor measurements to structured information and safety judgments.
+        highlights:
+          - "Conducted a systematic review of 136 journal studies on sensor-based construction site safety monitoring (Automation in Construction, 2027)."
+          - "Estimated worker proximity and safety attributes in highway work zones from a single equipment-view RGB camera (TRB 2027)."
+          - "Classified sidewalk activities from fiber-optic distributed acoustic sensing signals to distinguish e-scooter riding from pedestrian activities (TRB 2027)."
+          - "Built a multimodal framework that checks consistency between accident-news text and images (TRB 2026)."
+          - "Modeled long-term performance of open-graded friction course pavements for Georgia DOT project RP 25-02."
+          - "Built and field-tested a Raspberry Pi sensing system for environmental monitoring under a UGA E-SEED grant."
+          - "Mentored three undergraduates developing an IoT system for bridge vibration monitoring (VIPR 2601, Fall 2026)."
+
+      - company: Carnegie Mellon University
+        position: Research Assistant
+        location: Pittsburgh, PA
+        start_date: 2022-09
+        end_date: 2023-04
+        summary: Timelapse photogrammetry wireless sensing network for glacier monitoring.
+        highlights:
+          - "Designed circuit schematics and PCBs for a low-cost, solar-powered camera controller with scheduled image capture."
+          - "Assembled and tested the electronics and published hardware designs, control code, and build instructions on GitHub."
+
+      - company: Carnegie Mellon University
+        position: Summer Research Assistant
+        location: Pittsburgh, PA
+        start_date: 2022-06
+        end_date: 2022-08
+        summary: Community-based responsible autonomous infrastructure systems.
+        highlights:
+          - "Assessed infrastructure and environmental needs in Pittsburgh's Homewood community through community-plan review, site visits, and a literature review."
+
+    Publications:
+      - title: "Sensing, perception, and recognition for construction site safety: Systematic review and conceptual framework"
+        authors:
+          - Shuhan Yang
+          - Jian Liu
+          - Zhen Wang
+          - Linbing Wang
+        publisher: Automation in Construction, 194, 107387
+        releaseDate: 2027-01-01
+        url: https://doi.org/10.1016/j.autcon.2026.107387
+
+      - title: Worker-Level Proximity and Safety Attribute Estimation for Highway Work Zones Using a Single Equipment-View Camera
+        authors:
+          - Shuhan Yang
+          - Jiahui Huang
+          - Jian Liu
+          - Zhen Wang
+          - Linbing Wang
+        publisher: Transportation Research Board 106th Annual Meeting, Paper TRBAM-27-01671
+        releaseDate: 2027-01-01
+
+      - title: "Distributed Acoustic Sensing for Sidewalk Safety: Distinguishing E-Scooter Riding from Pedestrian Activities"
+        authors:
+          - Shuhan Yang
+          - Zhen Wang
+          - Steven Robert Binder
+          - Jian Liu
+          - Jiahui Huang
+          - Linbing Wang
+        publisher: Transportation Research Board 106th Annual Meeting, Paper TRBAM-27-00464
+        releaseDate: 2027-01-01
+
+      - title: A Multimodal Framework for Verifying Text-Image Consistency in Traffic Accident News
+        authors:
+          - Shuhan Yang
+          - Jian Liu
+          - Zhen Wang
+          - Linbing Wang
+        publisher: Transportation Research Board 105th Annual Meeting, Paper TRBAM-26-00296
+        releaseDate: 2026-01-01
+
+    Awards:
+      - title: Graduate Student Travel Grant
+        date: 2025-10-01
+        awarder: College of Engineering, University of Georgia
+        summary: Awarded for conference travel.
+
+    Skills:
+      - name: Programming
+        icon: fa-solid fa-hashtag
+        keywords: "Python (PyTorch, OpenCV, scikit-learn), C/Arduino, MATLAB, R"
+      - name: Methods
+        icon: fa-solid fa-hashtag
+        keywords: "Multimodal learning, computer vision, vision-language models"
+      - name: Sensing and hardware
+        icon: fa-solid fa-hashtag
+        keywords: "Distributed acoustic sensing, RGB–depth sensing, Raspberry Pi, MQTT, PCB prototyping"

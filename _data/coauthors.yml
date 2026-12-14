@@ -1,0 +1,6 @@
+# Add co-author homepages here so their names link automatically in the publication list.
+# Keys are last names in lower case without accents. Example:
+#
+# "wang":
+#   - firstname: ["Linbing", "L."]
+#     url: https://example.edu/

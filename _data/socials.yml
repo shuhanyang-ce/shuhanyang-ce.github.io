@@ -1,0 +1,8 @@
+# this file contains the social media links and usernames of the author
+# the socials will be displayed in the order they are defined here
+# for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+email: Shuhan.Yang3@uga.edu # your email address
+scholar_userid: RZG4axwAAAAJ # your Google Scholar ID
+github_username: WhiteMuyi # your GitHub user name
+linkedin_username: shuhanyang-cmu # your LinkedIn user name
+# cv_pdf: /assets/pdf/Shuhan_Yang_CV.pdf # add the public CV PDF to assets/pdf/ and uncomment this line
