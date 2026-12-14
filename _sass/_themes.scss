@@ -207,3 +207,23 @@ html[data-theme-setting="light"] {
 #light-toggle:hover .fa-half-sun-moon::after {
   color: var(--global-theme-color);
 }
+
+/*******************************************************************************
+ * Site-specific tweaks (not part of the upstream theme file)
+ ******************************************************************************/
+
+// Venue badges in the publication list: larger text that stays white in both
+// light and dark mode.
+.publications ol.bibliography li .abbr abbr.badge,
+.publications ol.bibliography li .abbr abbr.badge a,
+.publications ol.bibliography li .abbr abbr.badge div {
+  color: #ffffff !important;
+}
+
+.publications ol.bibliography li .abbr abbr.badge {
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 0.4em 0.5em;
+  line-height: 1.2;
+}
