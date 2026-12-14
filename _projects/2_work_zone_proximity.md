@@ -32,4 +32,5 @@ The calibrated depth module estimated distance with a mean absolute error below 
 
 **Output:** Transportation Research Board 106th Annual Meeting (2027), paper TRBAM-27-01671. A journal version is under review. Supported by the USDOT University Transportation Centers Program (CR2C2).
 
+- [Paper on UGA Open Scholar](https://doi.org/10.71927/UGA.28489)
 - [Dataset on GitHub](https://github.com/WhiteMuyi/work-zone-safety-rgbd-dataset)

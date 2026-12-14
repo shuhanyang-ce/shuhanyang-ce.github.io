@@ -17,7 +17,7 @@ Online news can supplement traffic accident data. Keyword searches return many u
     Text and image branches fused for three-class classification.
 </div>
 
-This study labels more than 2,000 news articles with paired images as consistent accident, non-accident, or text–image mismatch. It compares text-only, image-only, and multimodal models.
+This study labels more than 2,200 news articles with paired images as consistent accident, non-accident, or text–image mismatch. It compares text-only, image-only, and multimodal models.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
@@ -31,3 +31,5 @@ This study labels more than 2,000 news articles with paired images as consistent
 A fine-tuned CLIP-Large model reached a macro F1 of 0.90 on the three-class task. A simpler text–image fusion baseline reached 0.81.
 
 **Output:** Transportation Research Board 105th Annual Meeting (2026), paper TRBAM-26-00296.
+
+- [Paper on UGA Open Scholar](https://doi.org/10.71927/UGA.28410)
