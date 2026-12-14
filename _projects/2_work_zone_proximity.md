@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Worker proximity in highway work zones
+title: Worker proximity in work zones
 description: Distance and safety attributes for each worker from a single equipment-view camera
 img: assets/img/research/workzone-calibration.jpg
 importance: 2

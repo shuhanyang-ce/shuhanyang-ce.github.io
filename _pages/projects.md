@@ -6,7 +6,7 @@ description: Four studies that follow one path from a sensor measurement to a sa
 nav: true
 nav_order: 3
 display_categories: [work, fun]
-horizontal: false
+horizontal: true
 ---
 
 <!-- pages/projects.md -->

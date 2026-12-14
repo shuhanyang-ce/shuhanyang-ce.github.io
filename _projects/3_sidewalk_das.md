@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Distributed acoustic sensing for sidewalk safety
+title: Fiber-optic sensing for sidewalk safety
 description: Distinguishing e-scooter riding from pedestrian activity with a fiber on the sidewalk
 img: assets/img/research/das-deployment.jpg
 importance: 3

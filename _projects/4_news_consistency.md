@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Text–image consistency in traffic accident news
+title: Text–image consistency in accident news
 description: A multimodal framework for checking whether news text and images describe the same accident
 img: assets/img/research/news-clip.jpg
 importance: 4

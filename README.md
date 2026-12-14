@@ -13,6 +13,7 @@ Personal academic site built with the [al-folio](https://github.com/alshedivat/a
 | CV page                      | `_data/cv.yml`                                          |
 | Email, Scholar, GitHub links | `_data/socials.yml`                                     |
 | Site name, address, settings | `_config.yml`                                           |
+| Link and accent color        | `_sass/_themes.scss` (`--global-theme-color`)           |
 | Blog posts                   | `_posts/YYYY-MM-DD-title.md`                            |
 
 ## Turning on the blog
@@ -23,5 +24,5 @@ Personal academic site built with the [al-folio](https://github.com/alshedivat/a
 
 ## Adding a headshot and a CV PDF
 
-- Put the photo in `assets/img/` and uncomment the `image:` line in `_pages/about.md`.
+- Put the photo in `assets/img/` as `prof_pic.jpg` and uncomment the `profile` block in `_pages/about.md`.
 - Put the PDF in `assets/pdf/` and uncomment the `cv_pdf` lines in `_data/socials.yml` and `_pages/cv.md`.
