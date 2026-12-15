@@ -227,3 +227,16 @@ html[data-theme-setting="light"] {
   padding: 0.4em 0.5em;
   line-height: 1.2;
 }
+
+/* Subtle motion for page arrival and interactive links. */
+@media (prefers-reduced-motion: no-preference) {
+  .post-header { animation: site-intro 320ms ease-out both; }
+  .navbar .nav-link,
+  .publications .links a { transition: transform 160ms ease, color 160ms ease, background-color 160ms ease, border-color 160ms ease; }
+  .navbar .nav-link:hover, .navbar .nav-link:focus-visible,
+  .publications .links a:hover, .publications .links a:focus-visible { transform: translateY(-2px); }
+  @keyframes site-intro {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
