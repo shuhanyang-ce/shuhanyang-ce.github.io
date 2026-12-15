@@ -240,3 +240,8 @@ html[data-theme-setting="light"] {
     to { opacity: 1; transform: translateY(0); }
   }
 }
+
+/* Clean up CV date labels. */
+.cv .date-column .table-cv td { border: 0; padding: 0; }
+.cv .date-column .badge { font-size: 0.875rem; }
+.cv .list-group > .list-group-item { list-style: none; }
