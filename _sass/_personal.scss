@@ -350,10 +350,15 @@ body footer[role="contentinfo"] a { margin-left: .65em; color: var(--global-them
   .post .publications .abbr figure { display: none; }
   .post .publications ol.bibliography li .abbr abbr.badge { width: auto !important; margin: 0; }
   .post .publications ol.bibliography li .links a.btn { padding: .5rem .72rem; }
+  .post .cv .card > .table-cv td:first-child { overflow-wrap: normal; }
   .post .cv .list-group-item .table-cv { margin: 0; }
   .post .cv .list-group-item .table-cv td { padding-left: 0; }
   .post .cv .list-group-item .row { margin-inline: 0; }
   .post .cv .list-group-item .row > div { padding-inline: 0; }
+}
+@media (max-width: 375px) {
+  .post .cv .card > .table-cv td { display: block; padding: 0 !important; }
+  .post .cv .card > .table-cv tr + tr td:first-child { padding-top: .6rem !important; }
 }
 @media (max-width: 359px) {
   .sy-contact { column-gap: .72rem; }
