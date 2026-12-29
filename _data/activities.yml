@@ -1,0 +1,87 @@
+- month: "2026-11"
+  place: Athens, GA
+  caption: >-
+    I attended the **Georgia Transportation Summit**.
+  photos:
+    - file: georgia-transportation-summit-2026
+      width: 1125
+      height: 1500
+      alt: Shuhan Yang at the entrance to the 2026 Georgia Transportation Summit.
+
+- month: "2026-02"
+  place: Athens, GA
+  caption: >-
+    Our UGA team wrapped up a **Georgia DOT project** on predicting the long-term performance of open-graded friction course (OGFC) pavements in Georgia.
+  photos:
+    - file: ogfc-2026
+      width: 1400
+      height: 1050
+      alt: The four members of the UGA team at the final presentation for the OGFC project.
+
+- month: "2026-01"
+  place: Washington, D.C.
+  caption: >-
+    At the **TRB Annual Meeting**, I presented my poster on [text–image consistency in traffic accident news](/projects/4_news_consistency/).
+  photos:
+    - file: trb-2026
+      width: 1400
+      height: 787
+      alt: Shuhan Yang with the research team beside his poster at TRB 2026.
+    - file: trb-colleagues-2026
+      width: 1400
+      height: 1050
+      alt: Group photo with colleagues from UIUC and Georgia Tech at the TRB sign.
+
+- month: "2025-08"
+  place: Athens, GA
+  caption: >-
+    Prof. [Yuan Wang](https://sdxy.hhu.edu.cn/sdyyw/2022/1203/c17245a253522/page.htm) visited our lab to discuss **safety engineering research** at Hohai University and opportunities for collaboration with UGA. She also introduced Hohai’s College of Water Conservancy and Hydropower Engineering.
+  photos:
+    - file: hohai-talk-2025
+      width: 1400
+      height: 1050
+      alt: Prof. Yuan Wang presenting on safety engineering collaboration between Hohai University and UGA.
+    - file: hohai-visit-2025
+      width: 1400
+      height: 1050
+      alt: Our lab group with Prof. Yuan Wang after her talk.
+
+- month: "2025-04"
+  place: Athens, GA
+  caption: >-
+    With Prof. [J. David Frost](https://www.ce.gatech.edu/directory/person/j-david-frost) of Georgia Tech at a **symposium on convergent safety** organized by Prof. [Linbing Wang](https://eeti.uga.edu/people_post/linbing-wang/) at UGA.
+  photos:
+    - file: convergent-safety-2025
+      width: 1400
+      height: 787
+      alt: Group photo with Prof. J. David Frost and Prof. Linbing Wang at UGA.
+
+- month: "2024-02"
+  place: Athens, GA
+  caption: >-
+    With Prof. [Yonggang Huang](https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/huang-yonggang.html) after his **UGA Provost Signature Lecture** on shape-morphing surfaces.
+  photos:
+    - file: provost-lecture-2024
+      width: 1400
+      height: 1050
+      alt: Our group with Prof. Yonggang Huang after his lecture at UGA.
+
+- month: "2024-01"
+  place: Washington, D.C.
+  caption: >-
+    I joined my coauthors at the **TRB Annual Meeting** to present our poster on machine learning for balanced asphalt mix design.
+  photos:
+    - file: trb-2024
+      width: 1400
+      height: 1050
+      alt: Three coauthors at the balanced asphalt mix design poster at TRB 2024.
+
+- month: "2023-09"
+  place: Atlanta, GA
+  caption: >-
+    Our team showcased an IoT sensor network at the **GDOT–Georgia Transportation Institute Annual Research Expo** at One Georgia Center.
+  photos:
+    - file: research-expo-2023
+      width: 1400
+      height: 1050
+      alt: Our team with the UGA sensor network poster at One Georgia Center.
