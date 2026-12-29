@@ -19,6 +19,7 @@
       alt: The four members of the UGA team at the final presentation for the OGFC project.
 
 - month: "2026-01"
+  full_row: true
   place: Washington, D.C.
   caption: >-
     At the **TRB Annual Meeting**, I presented my poster on [text–image consistency in traffic accident news](/projects/4_news_consistency/).
@@ -26,37 +27,18 @@
     - file: trb-2026
       width: 1400
       height: 787
-      alt: Shuhan Yang with the research team beside his poster at TRB 2026.
-    - file: trb-colleagues-2026
-      width: 1400
-      height: 1050
-      alt: Group photo with colleagues from UIUC and Georgia Tech at the TRB sign.
-    - file: trb-hall-2026
-      width: 1400
-      height: 1050
-      alt: Shuhan Yang beside the large TRB letters in the convention center.
-    - file: trb-annual-meeting-2026
-      width: 1400
-      height: 1050
-      alt: Three conference attendees at the 2026 TRB Annual Meeting sign.
-    - file: trb-poster-session-2026
-      width: 1400
-      height: 1050
-      alt: A group of four at another poster during the TRB poster session.
+      alt: Shuhan Yang and three colleagues beside his poster at TRB 2026.
     - file: trb-group-2026
       width: 1400
       height: 1050
-      alt: Group photo in the convention center lobby at TRB 2026.
+      alt: The UGA group in the convention center lobby at TRB 2026.
 
 - month: "2025-08"
+  full_row: true
   place: Athens, GA
   caption: >-
     Prof. [Yuan Wang](https://sdxy.hhu.edu.cn/sdyyw/2022/1203/c17245a253522/page.htm) visited our lab to discuss **safety engineering research** at Hohai University and opportunities for collaboration with UGA. She also introduced Hohai’s College of Water Conservancy and Hydropower Engineering.
   photos:
-    - file: hohai-talk-2025
-      width: 1400
-      height: 1050
-      alt: Prof. Yuan Wang presenting on safety engineering collaboration between Hohai University and UGA.
     - file: hohai-visit-2025
       width: 1400
       height: 1050
@@ -65,10 +47,6 @@
       width: 1400
       height: 1050
       alt: Our group with Prof. Yuan Wang outside a brick arch on the UGA campus.
-    - file: hohai-stadium-2025
-      width: 1400
-      height: 1050
-      alt: Shuhan Yang and Prof. Yuan Wang overlooking the field at Sanford Stadium.
 
 - month: "2025-04"
   place: Athens, GA
