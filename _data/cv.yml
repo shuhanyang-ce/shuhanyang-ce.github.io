@@ -3,7 +3,7 @@ cv:
   label: Ph.D. Candidate, College of Engineering, University of Georgia
   email: Shuhan.Yang3@uga.edu
   location: Athens, GA
-  summary: I study reliable perception for human safety in the built environment. I use computer vision, LiDAR, and fiber-optic sensing to measure how people and machines interact in work zones and on roads and sidewalks.
+  summary: My research focuses on sensing and perception for construction and transportation safety. I analyze accident investigation reports to identify the information needed to recognize hazards. I develop methods to infer that information from sensor data and evaluate how uncertainty affects risk assessments.
 
   social_networks:
     - network: GitHub
