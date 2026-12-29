@@ -291,15 +291,21 @@ body footer[role="contentinfo"] a { margin-left: .65em; color: var(--global-them
   }
   #navbar button { min-width: 2.1rem; }
 }
+@media (min-width: 640px) and (max-width: 959px) {
+  .sy-contact .sy-email { margin-right: calc(100% - 13rem); }
+  .sy-contact { column-gap: .85rem; }
+}
 @media (max-width: 759px) {
   .sy-topic { grid-template-columns: 1fr; gap: 1.2rem; padding: 1.75rem 0; }
   .sy-figure { width: 100%; max-width: 24rem; }
   .sy-intro p, .sy-topic p { font-size: 1rem; }
   .post-header .desc span { display: none; }
   .post-header .desc a { display: block; width: fit-content; }
-  .sy-contact { column-gap: 1rem; margin-bottom: 1.2rem; }
-  .sy-contact .sy-email { margin-right: 30%; }
+  .sy-contact { column-gap: .8rem; margin-bottom: 1.2rem; }
   .sy-contact a { min-height: 2.5rem; }
+}
+@media (max-width: 699px) {
+  .sy-contact a:not(.sy-email) i { display: none; }
 }
 @media (max-width: 639px) {
   .post:has(.sy-intro) { --photo: clamp(4.7rem, 24vw, 7.1rem); --aside: 0px; }
@@ -317,7 +323,6 @@ body footer[role="contentinfo"] a { margin-left: .65em; color: var(--global-them
   .sy-contact { margin-top: 1.1rem; column-gap: .95rem; }
   .sy-contact a { font-size: .9rem; }
   .sy-contact .sy-email { margin-right: calc(100% - 13rem); }
-  .sy-contact a:not(.sy-email) i { display: none; }
   .sy-intro p.sy-bio { margin-top: 1rem; }
   .post article > h2 { margin-top: 2rem; padding-top: 1.25rem; }
 }
