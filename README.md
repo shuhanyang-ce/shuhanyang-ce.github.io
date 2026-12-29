@@ -1,28 +1,13 @@
-# Shuhan Yang homepage
+# Shuhan Yang
 
-Personal academic site built with the [al-folio](https://github.com/alshedivat/al-folio) Jekyll theme. GitHub Actions builds and publishes the site on every push to `main`.
+[Personal website](https://shuhanyang-ce.github.io/) built with Jekyll and [al-folio](https://github.com/alshedivat/al-folio). Edit `main`. GitHub Actions publishes the generated site to `gh-pages`.
 
-## Where things live
-
-| To change                    | Edit                                                    |
-| ---------------------------- | ------------------------------------------------------- |
-| Home page text and news      | `_pages/about.md`, `_news/`                             |
-| Publications                 | `_bibliography/papers.bib`                              |
-| Publication thumbnails       | `assets/img/publication_preview/`                       |
-| Research pages               | `_projects/`, figures in `assets/img/research/`         |
-| CV page                      | `_data/cv.yml`                                          |
-| Email, Scholar, GitHub links | `_data/socials.yml`                                     |
-| Site name, address, settings | `_config.yml`                                           |
-| Link and accent color        | `_sass/_themes.scss` (`--global-theme-color`)           |
-| Blog posts                   | `_posts/YYYY-MM-DD-title.md`                            |
-
-## Turning on the blog
-
-1. Add a post to `_posts/`.
-2. In `_pages/blog.md`, set `nav: true`.
-3. In `_pages/about.md`, set `latest_posts.enabled: true` to list recent posts on the home page.
-
-## Headshot and CV PDF
-
-- The headshot is `assets/img/prof_pic.jpg`. Replace that file to change the photo.
-- Put the PDF in `assets/pdf/` and uncomment the `cv_pdf` lines in `_data/socials.yml` and `_pages/cv.md`.
+| Section | Source |
+| --- | --- |
+| About and news | `_pages/about.md`, `_news/` |
+| Research | `_pages/projects.md`, `_projects/`, `assets/img/research/` |
+| Publications | `_bibliography/papers.bib`, `_data/venues.yml`, `assets/img/publication_preview/` |
+| Activities | `_data/activities.yml`, `assets/img/activities/` |
+| CV | `_data/cv.yml` |
+| Contact and portrait | `_data/socials.yml`, `assets/img/prof_pic.jpg` |
+| Site settings and appearance | `_config.yml`, `_sass/`, `assets/img/sensing-to-safety.svg` |

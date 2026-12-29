@@ -32,17 +32,15 @@ preview_note: Good things are in the works.
       <div class="sy-album">
         {% for event in year.items %}
           {% assign first = event.photos | first %}
-          <figure id="{{ first.file }}" class="sy-event{% if event.full_row or event.photos.size > 2 %} sy-spread{% endif %} {% if event.photos.size > 4 %}sy-multi{% else %}sy-count-{{ event.photos.size }}{% endif %}" style="--aspect: {{ first.width | times: 1.0 | divided_by: first.height }}">
+          <figure id="{{ first.file }}" class="sy-event{% if event.full_row %} sy-spread{% endif %} sy-count-{{ event.photos.size }}" style="--aspect: {{ first.width | times: 1.0 | divided_by: first.height }}">
             <div class="sy-photos">
               {% for photo in event.photos %}
-                {% if event.photos.size > 4 and forloop.index == 3 %}<div class="sy-strip">{% endif %}
                 <div{% if photo.height > photo.width %} class="sy-portrait-frame"{% endif %} style="--aspect: {{ photo.width | times: 1.0 | divided_by: photo.height }}">
                   <img src="{{ '/assets/img/activities/' | append: photo.file | append: '.webp' | relative_url }}"
                        width="{{ photo.width }}" height="{{ photo.height }}"
                        alt="{{ photo.alt | escape }}" data-zoomable
                        loading="{% if forloop.parentloop.index <= 2 and year.name == years.first.name %}eager{% else %}lazy{% endif %}" decoding="async">
                 </div>
-                {% if event.photos.size > 4 and forloop.last %}</div>{% endif %}
               {% endfor %}
             </div>
             <figcaption>
