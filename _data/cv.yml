@@ -3,7 +3,7 @@ cv:
   label: Ph.D. Candidate, College of Engineering, University of Georgia
   email: Shuhan.Yang3@uga.edu
   location: Athens, GA
-  summary: My research develops sensing and perception methods for human safety in construction and transportation environments. I organize this work with a Sensing–Perception–Recognition framework, which links sensor measurements to structured records of people, equipment, and site conditions and then to safety judgments.
+  summary: I study reliable perception for human safety in the built environment. I use computer vision, LiDAR, and fiber-optic sensing to measure how people and machines interact in work zones and on roads and sidewalks.
 
   social_networks:
     - network: GitHub
@@ -114,6 +114,41 @@ cv:
         publisher: Transportation Research Board 105th Annual Meeting, Paper TRBAM-26-00296
         releaseDate: 2026-01-01
         url: https://doi.org/10.71927/UGA.28410
+
+      - title: "International roughness index prediction based on Research Institute of Highway Ministry of Transport track data using multiple relation graphs and temporal graph attention network"
+        authors:
+          - Jian Liu
+          - Chunru Cheng
+          - Zhen Wang
+          - Shuhan Yang
+          - Ebenezer O. Fanijo
+          - Linbing Wang
+        publisher: Engineering Applications of Artificial Intelligence, 164, 113145
+        releaseDate: "2026"
+        url: https://doi.org/10.1016/j.engappai.2025.113145
+
+      - title: "Transitioning from lab-based to AI-assisted balanced mix design: Comprehensive overview of research, development, and future perspectives"
+        authors:
+          - Jian Liu
+          - Fangyu Liu
+          - Zhen Wang
+          - Shuhan Yang
+          - Ebenezer O. Fanijo
+          - Linbing Wang
+        publisher: Transportation Research Record, 2679(7), 29–63
+        releaseDate: "2025"
+        url: https://doi.org/10.1177/03611981251322465
+
+      - title: "Intelligent asphalt mixture design: A combined supervised machine learning and deep reinforcement learning approach"
+        authors:
+          - Jian Liu
+          - Chunru Cheng
+          - Zhen Wang
+          - Shuhan Yang
+          - Linbing Wang
+        publisher: Transportation Research Record, 2679(6), 704–724
+        releaseDate: "2025"
+        url: https://doi.org/10.1177/03611981251320382
 
     Awards:
       - title: Graduate Student Travel Grant
