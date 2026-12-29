@@ -196,7 +196,13 @@ body footer[role="contentinfo"] a { margin-left: .65em; color: var(--global-them
   padding: 2.1rem 0;
   border-top: 1px solid var(--global-divider-color);
 }
-.sy-topic h2 { margin: 0 0 .85rem; text-wrap: balance; }
+.sy-topic h2 { margin: 0 0 .85rem; text-wrap: balance; scroll-margin-top: 5rem; }
+.sy-topic .sy-question {
+  color: var(--global-theme-color);
+  font: italic 1.18rem/1.4 var(--serif);
+  text-wrap: pretty;
+}
+.sy-topic-images { display: grid; gap: 1rem; min-width: 0; }
 .sy-topic h2::before {
   content: counter(topic, decimal-leading-zero);
   display: block;
