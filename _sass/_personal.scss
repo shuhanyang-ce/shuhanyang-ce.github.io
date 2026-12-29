@@ -43,9 +43,17 @@ body .container[role="main"], #navbar > .container, body footer .container {
   font: 500 1.35rem/1.25 var(--serif);
   letter-spacing: -.045em;
   padding-left: 2.6rem;
-  background: url("../img/signal.svg") left center / 2.05rem auto no-repeat;
+  color-scheme: light;
+  background: url("../img/sensing-to-safety.svg") left center / 2.05rem auto no-repeat;
 }
-#navbar .container:not(:has(.navbar-brand))::before { content: "Shuhan Yang"; }
+html[data-theme="dark"] #navbar .navbar-brand,
+html[data-theme="dark"] #navbar .container:not(:has(.navbar-brand))::before {
+  color-scheme: dark;
+}
+#navbar .container:not(:has(.navbar-brand))::before {
+  content: "Shuhan Yang";
+  line-height: 2.2rem;
+}
 #navbar .navbar-brand span, .post .post-title span { font-weight: inherit !important; color: inherit; }
 #navbar .navbar-nav .nav-link {
   font-weight: 500;

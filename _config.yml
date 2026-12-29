@@ -14,7 +14,7 @@ footer_text: >
   <a href="mailto:Shuhan.Yang3@uga.edu">Shuhan.Yang3@uga.edu</a>
 keywords: sensing, perception, construction safety, transportation safety, computer vision, distributed acoustic sensing
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: signal.svg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: sensing-to-safety.svg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
 url: https://shuhanyang-ce.github.io # the base hostname & protocol for your site
