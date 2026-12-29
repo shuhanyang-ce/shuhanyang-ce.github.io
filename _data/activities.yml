@@ -31,6 +31,22 @@
       width: 1400
       height: 1050
       alt: Group photo with colleagues from UIUC and Georgia Tech at the TRB sign.
+    - file: trb-hall-2026
+      width: 1400
+      height: 1050
+      alt: Shuhan Yang beside the large TRB letters in the convention center.
+    - file: trb-annual-meeting-2026
+      width: 1400
+      height: 1050
+      alt: Three conference attendees at the 2026 TRB Annual Meeting sign.
+    - file: trb-poster-session-2026
+      width: 1400
+      height: 1050
+      alt: A group of four at another poster during the TRB poster session.
+    - file: trb-group-2026
+      width: 1400
+      height: 1050
+      alt: Group photo in the convention center lobby at TRB 2026.
 
 - month: "2025-08"
   place: Athens, GA
@@ -45,6 +61,14 @@
       width: 1400
       height: 1050
       alt: Our lab group with Prof. Yuan Wang after her talk.
+    - file: hohai-campus-2025
+      width: 1400
+      height: 1050
+      alt: Our group with Prof. Yuan Wang outside a brick arch on the UGA campus.
+    - file: hohai-stadium-2025
+      width: 1400
+      height: 1050
+      alt: Shuhan Yang and Prof. Yuan Wang overlooking the field at Sanford Stadium.
 
 - month: "2025-04"
   place: Athens, GA
@@ -75,6 +99,10 @@
       width: 1400
       height: 1050
       alt: Three coauthors at the balanced asphalt mix design poster at TRB 2024.
+    - file: trb-group-2024
+      width: 1400
+      height: 1050
+      alt: Group photo in the convention center lobby at TRB 2024.
 
 - month: "2023-09"
   place: Atlanta, GA
