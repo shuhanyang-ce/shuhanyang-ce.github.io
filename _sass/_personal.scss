@@ -288,6 +288,10 @@ body footer[role="contentinfo"] a { margin-left: .65em; color: var(--global-them
 .post .cv .date-column .table-cv td { padding: 0; }
 .post .cv h6 { line-height: 1.45; }
 @media (min-width: 576px) {
+  .post .publications .abbr:has(img[src*="/trb-2027-"]) {
+    flex: 0 0 28%;
+    max-width: 28%;
+  }
   .post .publications ol.bibliography li .row > .col-sm-8 {
     flex: 1 1 0;
     min-width: 0;
@@ -347,7 +351,8 @@ body footer[role="contentinfo"] a { margin-left: .65em; color: var(--global-them
   .post .news .table th, .post .news .table td { display: block; width: 100% !important; padding: 0; }
   .post .news .table th { font-size: .82rem; margin-top: .6rem; }
   .post .news .table td { margin-bottom: .85rem; }
-  .post .publications .abbr figure { display: none; }
+  .post .publications .abbr figure:not(:has(img[src*="/trb-2027-"])) { display: none; }
+  .post .publications .abbr figure { margin: 0; }
   .post .publications ol.bibliography li .abbr abbr.badge { width: auto !important; margin: 0; }
   .post .publications ol.bibliography li .links a.btn { padding: .5rem .72rem; }
   .post .cv .card > .table-cv td:first-child { overflow-wrap: normal; }
