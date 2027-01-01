@@ -288,7 +288,7 @@ body footer[role="contentinfo"] a { margin-left: .65em; color: var(--global-them
 .post .cv .date-column .table-cv td { padding: 0; }
 .post .cv h6 { line-height: 1.45; }
 @media (min-width: 576px) {
-  .post .publications .abbr:has(img[src*="/trb-2027-"]) {
+  .post .publications .abbr:has(figure) {
     flex: 0 0 28%;
     max-width: 28%;
   }
