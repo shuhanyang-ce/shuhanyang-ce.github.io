@@ -28,6 +28,7 @@ html[data-theme="dark"] body.fixed-top-nav {
   --global-divider-color: #304749;
 }
 body a { text-underline-offset: .21em; }
+body > .medium-zoom-overlay, body > .medium-zoom-image--opened { z-index: 1100; }
 body :focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 4px; }
 body .container[role="main"], #navbar > .container, body footer .container {
   padding-inline: var(--gutter);
